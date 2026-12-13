@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>갤러리 정리왕 개인정보 처리방침</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f2f3f7;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --border: #e2e5ec;
+      --accent: #005fcc;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0b0d10;
+        --card: #16191f;
+        --text: #f3f5f8;
+        --muted: #a0aab8;
+        --border: #2a303b;
+        --accent: #66acff;
+      }
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px 48px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", Roboto, sans-serif;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+    }
+    h1 { font-size: 1.5rem; margin: 0 0 8px; }
+    h2 { font-size: 1.1rem; margin: 28px 0 10px; }
+    p, li { color: var(--text); font-size: 0.96rem; }
+    .meta { color: var(--muted); font-size: 0.88rem; margin-bottom: 20px; }
+    .box {
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+      border-left: 3px solid var(--accent);
+      padding: 12px 14px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+    a { color: var(--accent); }
+    ul { padding-left: 20px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>갤러리 정리왕 개인정보 처리방침</h1>
+    <p class="meta">앱 이름: 갤러리 정리왕 (com.galleryking.app) · 시행일: 2026년 12월 13일</p>
+
+    <div class="box">
+      <strong>핵심 요약:</strong> 갤러리 정리왕은 사용자의 사진·동영상 분석, 텍스트/바코드/얼굴 인식, 동영상 압축을
+      <strong>100% 사용자 기기 내부에서만 처리</strong>합니다. 개발자는 사용자의 사진, 동영상, 파일 목록, OCR 텍스트를
+      외부 서버로 전송하거나 수집·저장하지 않습니다.
+    </div>
+
+    <h2>1. 수집하는 개인정보 및 처리 방식</h2>
+    <ul>
+      <li><strong>개발자가 직접 수집하는 개인정보: 없음</strong> (회원가입·로그인 없음, 자체 서버 미운영)</li>
+      <li><strong>사진·동영상 분석 데이터:</strong> 중복 사진 비교, 기프티콘·영수증·문서 인식, 유사 사진 분류, 동영상 압축 결과 및 "항상 보관" 설정은 모두 사용자 기기 내부(로컬 저장소)에만 저장됩니다.</li>
+      <li><strong>진단 기록(선택):</strong> 스캔 중 비정상 종료 원인을 확인하기 위한 진단 로그는 기기 내부에만 저장되며, 사용자가 직접 <em>공유</em> 버튼을 누를 때만 선택한 앱으로 전달됩니다.</li>
+    </ul>
+
+    <h2>2. 앱 접근 권한 및 사용 목적</h2>
+    <ul>
+      <li><strong>사진 및 동영상 접근 (<code>READ_MEDIA_IMAGES</code>, <code>READ_MEDIA_VIDEO</code>, <code>READ_MEDIA_VISUAL_USER_SELECTED</code>):</strong> 중복·유사 사진 탐지, 기프티콘·영수증·민감 문서 분류, 폴더 모으기, 대용량 동영상 압축 및 휴지통 이동을 위해 사용합니다.</li>
+      <li><strong>알림 (<code>POST_NOTIFICATIONS</code>, 선택):</strong> 대량 스캔 또는 동영상 압축 진행 상태를 알리기 위해 사용합니다. 거부해도 앱 핵심 기능을 이용할 수 있습니다.</li>
+      <li><strong>네트워크 접근 (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Google AdMob 광고 표시를 위해서만 사용합니다.</li>
+    </ul>
+
+    <h2>3. 제3자 서비스 (Google AdMob)</h2>
+    <p>
+      본 앱은 무료 제공을 위해 Google LLC의 <strong>Google AdMob</strong> 광고 SDK를 사용합니다.
+      AdMob은 광고 제공, 성과 측정 및 부정 클릭 방지를 위해 광고 ID(AAID), 기기 정보, 대략적인 위치 정보,
+      광고 상호작용 데이터를 자동으로 수집·처리할 수 있습니다.
+    </p>
+    <ul>
+      <li>Google 개인정보 처리방침: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+      <li>광고 맞춤설정 관리: Android 기기 <em>설정 &gt; Google &gt; 광고</em>에서 광고 ID를 재설정하거나 삭제할 수 있습니다.</li>
+    </ul>
+
+    <h2>4. 개인정보의 보관 및 파기</h2>
+    <p>
+      개발자 서버에 저장되는 개인정보는 없습니다. 기기 내부에 저장된 스캔 캐시 및 설정은 앱을 삭제하거나
+      기기 설정에서 앱 데이터를 지우면 즉시 완전히 파기됩니다.
+    </p>
+
+    <h2>5. 아동의 개인정보 보호</h2>
+    <p>
+      본 앱은 만 14세 미만(또는 거주 국가 기준 법정 연령 미만) 아동을 대상으로 하지 않으며, 아동의 개인정보를 고의로 수집하지 않습니다.
+    </p>
+
+    <h2>6. 문의처</h2>
+    <p>
+      개인정보 처리방침과 관련한 문의는 아래 이메일로 연락해 주세요.<br />
+      <strong>이메일:</strong> <a href="mailto:weap000000n7@gmail.com">weap000000n7@gmail.com</a>
+    </p>
+
+    <hr style="border: none; border-top: 1px solid var(--border); margin: 28px 0;" />
+
+    <h2>Privacy Policy Summary (English)</h2>
+    <p>
+      <strong>Gallery King (com.galleryking.app)</strong> processes all photo/video analysis, on-device OCR, barcode/face detection,
+      and video compression strictly on your device. No photos, videos, or personal files are uploaded to developer servers.
+      Network access is used solely by <strong>Google AdMob</strong> to display ads, which may collect advertising identifiers and
+      diagnostic data in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.
+      Contact: <a href="mailto:weap000000n7@gmail.com">weap000000n7@gmail.com</a>
+    </p>
+  </main>
+</body>
+</html>
